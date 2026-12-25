@@ -1,0 +1,26 @@
+Superstore Sales Analysis using SQL
+
+Project Overview:
+Analyzed 9,994 sales records from a US superstore (2014-2017) using MySQL to find which products, regions, and customers generate profit and which ones cause losses.
+
+Tools Used: MySQL, SQL
+Total Sales: $2,272,449
+Total Profit: $282,857
+
+Key Findings:
+
+1. Technology is the most profitable category with $145,387 profit and a 17.39% profit margin.
+2. Furniture has high sales of $733,046 but only $16,980 profit, a margin of just 2.32%.
+3. Texas has the highest loss of -$25,534 despite high sales of $169,553.
+4. The West region earns the most profit, while the Central region earns the least.
+5. Standard Class is the most used ship mode with 2,945 orders.
+
+Recommendations:
+
+1. Reduce discounts on Furniture, especially Tables and Bookcases, to improve its low profit margin.
+2. Review pricing and discount policy in Texas, Ohio, and Pennsylvania to control losses.
+3. Focus marketing on Technology and Office Supplies, which give the highest profit margin.
+4. Improve performance in the Central region.
+
+Conclusion:
+Sales alone do not mean profit. Furniture and Texas show high sales but very low or negative profit, so the company should focus on profitable categories and regions instead of only increasing sales.
